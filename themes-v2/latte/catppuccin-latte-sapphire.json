@@ -81,7 +81,7 @@
         "removed": "#d20f39"
       },
       "lineNumber": {
-        "text": "#acb0be",
+        "text": "#7c7f93",
         "background": {
           "added": "#dee8e0",
           "removed": "#ecdae2"
@@ -90,7 +90,7 @@
     },
     "syntax": {
       "comment": "#7c7f93",
-      "keyword": "#209fb5",
+      "keyword": "#8839ef",
       "function": "#1e66f5",
       "variable": "#d20f39",
       "string": "#40a02b",
